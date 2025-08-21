@@ -1,0 +1,52 @@
+.button {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(1.5px);
+
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  border-radius: 50px;
+  width: 250px;
+  height: 50px;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.button:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.button.highlight{
+  background: rgba(0, 255, 0, 0.175);
+}
+.button.highlight:hover {
+  background: rgba(1, 255, 81, 0.457);
+}
+
+.button_text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 1rem;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+}
+
+.button_icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  margin: 5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+  border-radius: 50px;
+}
+
+
+/* QUERIES */
+
+

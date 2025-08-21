@@ -1,0 +1,12 @@
+<div class="star-rating" attr.aria-label="Rating: {{ rating }} out of {{ maxStars }} stars">
+  @for (i of getStarsArray(); track i) {
+    <span 
+      class="star" 
+      [class.filled]="i <= rating"
+      [class.half]="i > rating && i - 1 < rating"
+    >
+      ★
+    </span>
+  }
+  <span class="sr-only">{{ rating }} out of {{ maxStars }} stars</span>
+</div>

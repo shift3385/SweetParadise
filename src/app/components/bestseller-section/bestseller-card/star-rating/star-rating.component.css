@@ -1,0 +1,38 @@
+.star-rating {
+  font-size: 24px;
+  color: #ddd; /* Color base (estrellas vacías) */
+  display: inline-flex;
+  gap: 2px;
+}
+
+.star {
+  cursor: default;
+}
+
+.filled {
+  color: gold; /* Estrella llena */
+}
+
+.half {
+  position: relative;
+}
+
+.half::before {
+  content: '★';
+  position: absolute;
+  width: 50%; /* Media estrella */
+  overflow: hidden;
+  color: gold;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
